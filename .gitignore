@@ -1,0 +1,15 @@
+*.iml
+.gradle
+.kotlin/
+local.properties
+/.idea/*
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# YOLO26 のモデル（AGPL-3.0）は同梱しない。scripts/export_model.py で作る
+/app/src/main/assets/*.tflite
+# モデル変換の作業ディレクトリ
+/yolo_work
+.DS_Store

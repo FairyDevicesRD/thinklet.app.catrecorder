@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ランチャーアイコンの前景（monochrome にも使う）。
+  猫の顔を、adaptive icon のセーフゾーン（中央の直径 66dp の円）に収めている。
+  目と鼻は顔の穴（evenOdd）にして背景の色を見せる
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 耳 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33.2,33.2 L41,51.4 L67,51.4 L74.8,33.2 L64.4,43.6 L43.6,43.6 Z" />
+    <!-- 顔（目と鼻の穴つき） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M35.8,56.6 a18.2,18.2 0 1,0 36.4,0 a18.2,18.2 0 1,0 -36.4,0 Z
+            M43.34,54 a2.86,2.86 0 1,0 5.72,0 a2.86,2.86 0 1,0 -5.72,0 Z
+            M58.94,54 a2.86,2.86 0 1,0 5.72,0 a2.86,2.86 0 1,0 -5.72,0 Z
+            M54,60.5 L50.75,63.75 L57.25,63.75 Z" />
+</vector>
