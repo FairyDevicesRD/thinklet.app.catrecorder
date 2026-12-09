@@ -1,5 +1,7 @@
 # CatRecorder
 
+[![CI](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml/badge.svg)](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml)
+
 カメラに猫が映ったら自動で録画する Android アプリのサンプルです。Fairy Devices のウェアラブルカメラ [THINKLET](https://mimi.fd.ai/thinklet/) で、エッジ推論をしながら 30fps で録画するための工夫を実装しています。
 
 工夫の内容と計測の結果は、Zenn の記事「[THINKLETでエッジ推論しながら30fpsで録画する：LiteRTのGPU推論を活かす工夫](https://zenn.dev/fairydevices/articles/916cdffe02b80f)」で紹介しています。
@@ -93,6 +95,10 @@ app/src/main/java/ai/fd/thinklet/app/catrecorder/
 - LiteRT 2.3.0（`litert` / `litert-gpu`）
 - Jetpack Compose（BOM 2026.09.00）、Material 3、Lifecycle 2.11.0
 - テスト：JUnit 4、kotlinx-coroutines-test、AndroidX Test、Compose UI Test
+
+## コントリビューション
+
+Issue や Pull Request の送り方は [CONTRIBUTING.md](CONTRIBUTING.md) を、脆弱性の報告は [SECURITY.md](SECURITY.md) を参照してください。
 
 ## ライセンス
 

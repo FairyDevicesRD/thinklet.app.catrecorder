@@ -1,0 +1,32 @@
+version: 2
+updates:
+  # Gradle（gradle/libs.versions.toml のライブラリとプラグイン、Gradle Wrapper）
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Asia/Tokyo
+    open-pull-requests-limit: 10
+    groups:
+      # AndroidX は互いに版を合わせることが多いので、まとめて 1 つの PR にする
+      androidx:
+        patterns:
+          - "androidx.*"
+
+  # GitHub Actions（コミットの SHA で固定しているアクション）
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Asia/Tokyo
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+
+# scripts/export_model.py の Python の依存は、書き出したモデルの出力の形式を保つために
+# 版を固定しているので、Dependabot の対象にしない（README の「モデルとライセンス」を参照）
