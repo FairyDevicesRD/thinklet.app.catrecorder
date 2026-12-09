@@ -71,6 +71,7 @@ MVVM に従い、UI・ドメイン・データ・解析のレイヤーに分け�
 app/src/main/java/ai/fd/thinklet/app/catrecorder/
 ├── MainActivity.kt              # 権限の確認とカメラ画面
 ├── AppPermissions.kt            # 要求する権限（マイクは任意）
+├── CatRecorderApplication.kt    # CameraX の設定を渡す（背面カメラだけを使う）
 ├── analysis/                    # 猫の検出
 │   ├── CatAnalyzer.kt           # CameraX の ImageAnalysis。前処理・推論・後処理と、CPU から GPU への切り替え
 │   ├── LiteRtEngine.kt          # LiteRT の CompiledModel（GPU＋CPU の指定、GpuOptions のキャッシュ）
@@ -84,6 +85,7 @@ app/src/main/java/ai/fd/thinklet/app/catrecorder/
 │   └── ...
 ├── data/
 │   ├── camera/CameraSession.kt  # CameraX のユースケース（エンコーダー用の Preview と ImageAnalysis）
+│   ├── camera/BackCameraConfig.kt # 前面カメラを探すリトライ（約 6 秒）を避ける CameraX の設定
 │   ├── recording/               # 常時エンコード・プリロール・MP4 への書き出し・MediaStore への保存
 │   └── SoundPoolSoundPlayer.kt  # 効果音
 └── ui/                          # Jetpack Compose の画面と CameraViewModel
@@ -92,7 +94,7 @@ app/src/main/java/ai/fd/thinklet/app/catrecorder/
 ## 使っている主なライブラリ
 
 - CameraX 1.7.0（`camera-core` / `camera-camera2` / `camera-lifecycle`）
-- LiteRT 2.3.0（`litert` / `litert-gpu`）
+- LiteRT 2.4.1（`litert` / `litert-gpu`）
 - Jetpack Compose（BOM 2026.12.00）、Material 3、Lifecycle 2.11.0
 - テスト：JUnit 4、kotlinx-coroutines-test、AndroidX Test、Compose UI Test
 
