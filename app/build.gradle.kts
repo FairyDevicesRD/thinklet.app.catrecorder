@@ -6,7 +6,10 @@ plugins {
 
 android {
     namespace = "ai.fd.thinklet.app.catrecorder"
-    compileSdk = 37
+    compileSdk {
+        // Compose 1.13（BOM 2026.12.00）が 37.1 以上を求める
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "ai.fd.thinklet.app.catrecorder"

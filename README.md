@@ -20,7 +20,7 @@
 ## 動作環境
 
 - THINKLET（Android 8.1）で確かめています。minSdk は 27 です
-- ビルド：Android Studio（JDK 17）、Gradle 9.8.1、Android Gradle Plugin 9.4.1、Kotlin 2.4.21
+- ビルド：Android Studio（JDK 17）、Gradle 9.9.3、Android Gradle Plugin 9.5.3、Kotlin 2.5.0
 - モデルの書き出し：[uv](https://docs.astral.sh/uv/)（Python は uv が用意します）
 
 ## モデルとライセンス
@@ -91,9 +91,9 @@ app/src/main/java/ai/fd/thinklet/app/catrecorder/
 
 ## 使っている主なライブラリ
 
-- CameraX 1.6.2（`camera-core` / `camera-camera2` / `camera-lifecycle`）
+- CameraX 1.7.0（`camera-core` / `camera-camera2` / `camera-lifecycle`）
 - LiteRT 2.3.0（`litert` / `litert-gpu`）
-- Jetpack Compose（BOM 2026.09.00）、Material 3、Lifecycle 2.11.0
+- Jetpack Compose（BOM 2026.12.00）、Material 3、Lifecycle 2.11.0
 - テスト：JUnit 4、kotlinx-coroutines-test、AndroidX Test、Compose UI Test
 
 ## コントリビューション
