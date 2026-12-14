@@ -10,7 +10,7 @@ lifecycleRuntimeKtx = "2.11.0"
 coroutinesTest = "1.11.0"
 activityCompose = "1.13.0"
 composeBom = "2026.12.00"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 camerax = "1.7.0"
 litert = "2.4.1"
 
