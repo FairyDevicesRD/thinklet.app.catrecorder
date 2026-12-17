@@ -12,7 +12,7 @@ activityCompose = "1.13.0"
 composeBom = "2026.12.00"
 ktlint = "15.0.1"
 camerax = "1.7.0"
-litert = "2.4.1"
+litert = "2.4.2"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
