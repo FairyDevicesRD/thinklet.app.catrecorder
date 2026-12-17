@@ -197,8 +197,9 @@ class CatAnalyzer(
 
     override fun analyze(imageProxy: ImageProxy) {
         imageProxy.use {
-            val yPlane = it.planes[0]
-            val luma = LumaMeter.averageLuma(yPlane.buffer, it.width, it.height, yPlane.rowStride, yPlane.pixelStride)
+            // ImageAnalysis の出力を RGBA_8888 にしているので、プレーンは 1 枚で、輝度（Y）のプレーンは無い
+            val rgbaPlane = it.planes[0]
+            val luma = LumaMeter.averageLuma(rgbaPlane.buffer, it.width, it.height, rgbaPlane.rowStride, rgbaPlane.pixelStride)
             onSceneBrightnessMeasured(luma, it.imageInfo.timestamp / 1_000_000)
             if (isDetectionPaused) return
 
