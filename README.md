@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml/badge.svg)](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml)
 
-カメラに猫が映ったら自動で録画する Android アプリのサンプルです。Fairy Devices のウェアラブルカメラ [THINKLET](https://mimi.fd.ai/thinklet/) で、エッジ推論をしながら 30fps で録画するための工夫を実装しています。
+カメラに猫が映ったら自動で録画する Android アプリのサンプルです。Fairy Devices のウェアラブルカメラ [THINKLET](https://mimi.fairydevices.jp/technology/device/thinklet/) で、エッジ推論をしながら 30fps で録画するための工夫を実装しています。
 
 工夫の内容と計測の結果は、Zenn の記事「[THINKLETでエッジ推論しながら30fpsで録画する：LiteRTのGPU推論を活かす工夫](https://zenn.dev/fairydevices/articles/916cdffe02b80f)」で紹介しています。
 
@@ -104,4 +104,4 @@ Issue や Pull Request の送り方は [CONTRIBUTING.md](CONTRIBUTING.md) を、
 
 ## ライセンス
 
-このリポジトリのコードは [MIT License](LICENSE) です。YOLO26 のモデルは含まれず、上の「モデルとライセンス」のとおり AGPL-3.0 です。
+このリポジトリのコードは [MIT License](LICENSE) です。録画の開始と終了の効果音（`app/src/main/res/raw/` の `cat_record_start.wav` と `cat_record_end.wav`）はこのサンプルのために自作したもので、同じく MIT License です。YOLO26 のモデルは含まれず、上の「モデルとライセンス」のとおり AGPL-3.0 です。
