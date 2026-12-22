@@ -1,6 +1,6 @@
 # CatRecorder
 
-[![CI](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml/badge.svg)](https://github.com/FairyDevices/thinklet.app.catrecorder/actions/workflows/ci.yml)
+[![CI](https://github.com/FairyDevicesRD/thinklet.app.catrecorder/actions/workflows/ci.yml/badge.svg)](https://github.com/FairyDevicesRD/thinklet.app.catrecorder/actions/workflows/ci.yml)
 
 カメラに猫が映ったら自動で録画する Android アプリのサンプルです。Fairy Devices のウェアラブルカメラ [THINKLET](https://mimi.fairydevices.jp/technology/device/thinklet/) で、エッジ推論をしながら 30fps で録画するための工夫を実装しています。
 

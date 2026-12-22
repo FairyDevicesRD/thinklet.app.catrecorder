@@ -6,7 +6,7 @@
 
 ## 脆弱性の報告
 
-脆弱性を見つけたときは、公開の Issue や Pull Request には書かず、GitHub の [Private vulnerability reporting](https://github.com/FairyDevices/thinklet.app.catrecorder/security/advisories/new)（このリポジトリの「Security」タブの「Report a vulnerability」）から報告してください。
+脆弱性を見つけたときは、公開の Issue や Pull Request には書かず、GitHub の [Private vulnerability reporting](https://github.com/FairyDevicesRD/thinklet.app.catrecorder/security/advisories/new)（このリポジトリの「Security」タブの「Report a vulnerability」）から報告してください。
 
 報告には、次の内容を含めてください。
 
