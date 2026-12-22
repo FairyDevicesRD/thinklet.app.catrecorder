@@ -94,7 +94,7 @@ app/src/main/java/ai/fd/thinklet/app/catrecorder/
 ## 使っている主なライブラリ
 
 - CameraX 1.7.0（`camera-core` / `camera-camera2` / `camera-lifecycle`）
-- LiteRT 2.4.2（`litert` / `litert-gpu`）
+- LiteRT 2.5.0（`litert` / `litert-gpu`）
 - Jetpack Compose（BOM 2026.12.00）、Material 3、Lifecycle 2.11.0
 - テスト：JUnit 4、kotlinx-coroutines-test、AndroidX Test、Compose UI Test
 
